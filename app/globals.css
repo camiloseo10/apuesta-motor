@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom, transparent, rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+  font-size: 1.05rem; /* Aumentamos el tamaño base del texto */
+}
+
+/* Estrategia de fuentes mixtas: Rajdhani para títulos, Inter para contenido */
+/* Eliminamos text-transform: uppercase; para mostrar texto en formato normal */
+h1,
+h2,
+h3 {
+  font-family: var(--font-rajdhani);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Clases para reemplazar H4 y H5 manteniendo su estilo visual */
+.text-h4 {
+  font-family: var(--font-rajdhani);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 1.25rem; /* Tamaño típico de H4 */
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.text-h5 {
+  font-family: var(--font-rajdhani);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 1.125rem; /* Tamaño típico de H5 */
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+p,
+li,
+span,
+div,
+a {
+  font-family: var(--font-inter);
+}
+
+.hero-title {
+  font-family: var(--font-rajdhani);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+}
+
+.nav-link {
+  font-family: var(--font-rajdhani);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* Clases de utilidad para aplicar fuentes específicas */
+.font-heading {
+  font-family: var(--font-rajdhani);
+}
+
+.font-body {
+  font-family: var(--font-inter);
+}
+
+/* Border radius personalizado - 10px para coincidir con la imagen */
+.rounded-custom {
+  border-radius: 10px;
+}
+
+/* Colores personalizados */
+.text-f1-red {
+  color: #e10600;
+}
+
+.bg-f1-red {
+  background-color: #e10600;
+}
+
+.bg-f1-blue {
+  background-color: #000e2f;
+}
+
+/* Estilos para border-radius en elementos específicos */
+table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+button,
+.btn,
+[type="button"],
+[type="submit"] {
+  border-radius: 10px;
+}
+
+.card,
+.container-card,
+.panel {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card img,
+.container-card img {
+  border-radius: 8px;
+}
+
+/* Estilos para tablas de estadísticas */
+.stats-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.stats-table th {
+  background-color: #000e2f;
+  color: white;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.stats-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.stats-table tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.stats-table tr:nth-child(odd) {
+  background-color: white;
+}
+
+.stats-table tr:last-child td {
+  border-bottom: none;
+}
+
+.stats-table .victory-count {
+  color: #e10600;
+  font-weight: 600;
+}
+
+.stats-table-caption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: #64748b;
+  text-align: left;
+}
+
+.stats-warning {
+  background-color: #fff9e6;
+  border: 1px solid #ffeeba;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+  color: #856404;
+  display: flex;
+  align-items: flex-start;
+}
+
+.stats-warning svg {
+  flex-shrink: 0;
+  margin-right: 0.75rem;
+  margin-top: 0.125rem;
+}
+
+.stats-warning strong {
+  color: #e10600;
+}

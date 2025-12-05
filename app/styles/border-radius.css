@@ -1,0 +1,32 @@
+/* Aplicamos border-radius personalizado a elementos clave */
+.rounded-custom {
+  border-radius: 10px;
+}
+
+/* Tablas */
+table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Botones */
+button,
+.btn,
+[type="button"],
+[type="submit"] {
+  border-radius: 10px;
+}
+
+/* Tarjetas y contenedores */
+.card,
+.container-card,
+.panel {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Imágenes dentro de tarjetas */
+.card img,
+.container-card img {
+  border-radius: 8px;
+}
